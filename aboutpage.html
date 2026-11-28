@@ -10,7 +10,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Handjet:wght,ELSH@100..900,2&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Oooh+Baby&display=swap" rel="stylesheet">
 
-
     <style>
       /* Font for "Recipes" in the nav bar */
       @font-face {
@@ -35,7 +34,7 @@
       
       /* Background image of recipe book + gingham */
       body {
-        background-image: url("homepage.png");
+        background-image: url("aboutpage.png");
         background-repeat: repeat-y;
         width: 1440px;
       }
@@ -128,31 +127,39 @@
         gap: 75px;
       }
 
-      .recipe-icons {
+      .head-shot {
         width: 100px;
         height: 20px;
         text-align: center;
+        margin-left: -120px;
+        margin-top: -430px;
       }
 
-      .recipe-icons h3 {
-        margin-top: 7px;
-        font-size: 25px;
-        font-weight: 600;
-      }
-
-      .title-section {
+      .about-section {
         display: grid;
-        grid-template-columns: 100%;
-        margin-top: 100px;
+        grid-template-columns: 30% 70%;
       }
-
-      .title-section h4 {
+      
+      .about-section h4 {
         width: 600px;
         margin: 0 auto;
-        padding-top: 100px;
         padding-bottom: 20px;
         position: relative;
         left: 10px;
+        margin-top: 150px;
+        margin-left: 400px;
+        font-size: 64px;
+      }
+      
+        .about-section h3 {
+        width: 600px;
+        position: inline;
+        font-family: "GailRock";
+        font-weight: 400;
+        font-style: normal;
+        font-size: 20px;
+        margin-left: 210px;
+        margin-top: 215px;  
       }
     </style>
   </head>
@@ -166,11 +173,16 @@
       </ul>
     </nav>
     <div class="sections">
-      <div class="title-section">
+      <div class="about-section">
         <h4>Hi, I'm Elena</h4>
+        <h3>
+          <p>
+                 A university student with a passion for all things handmade. With a passion for baking that started in childhood, the transition from high school to university is when I began to really cook for myself. With a desire to not rely on the typical ‘uni meals’, I started my search for online recipes- each growing more detailed then the last. In an effort to prove that good cooking doesn’t have to be hard, this website acts as a digital archive for some of my favorite recipes I’ve made thus far.
+          </p>
+        </h3>
       </div>
       <div class="container">
-        <div class="recipe-icons">
+        <div class="head-shot">
           <img src="headshot.png" alt="A photo of me during sunset" width = 350px>
         </div>
       </div>
