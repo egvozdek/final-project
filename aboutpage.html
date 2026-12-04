@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Handjet:wght,ELSH@100..900,2&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Oooh+Baby&display=swap" rel="stylesheet">
+    
     <style>
       /* Font for "Recipes" in the nav bar */
       @font-face {
@@ -50,53 +51,42 @@
         text-align: center;
       }
 
-      /* nav bar at the top */
-      nav {
+      ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
         background-color: white;
-        margin: 0px;
-        padding-left: 30px;
-        width: 1440px;
-        height: 70px;
-        margin-top: -5px;
-        margin-left: -5px;
-        gap: 20px;
+        font-family: "GailRock";
+        font-size: 20px;
       }
 
-      nav h1 {
-        display: inline;
+      .logo {
+        font-family: "Handjet", sans-serif;
+        font-size: 30px;
+        font-weight: 600;
+      }
+
+      ul li {
         float: left;
-        margin-left: 5px;
-        margin-top: 6.5px;
       }
 
-       nav h2 {
-        display: inline;
-        float: right;
-        margin-right: 90;
-        right: 150px;
-        font-family: "GailRock";
-        font-weight: 400;
-        font-style: normal;
-      }
-      
-      nav h3 {
-        display: inline;
-        float: right;
-        margin-right: 90;
-        right: 150px;
-        font-family: "GailRock";
-        font-weight: 400;
-        font-style: normal;
+      ul h2 {
+        font-family: "Handjet", sans-serif;
+        font-size: 25px;
       }
 
-      nav li {
-        display: inline-block;
-        margin-right: 20px;
-      }
-
-      nav a {
-        text-decoration: none;
+      ul li a {
+        display: block;
         color: black;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+      }
+
+      ul li a:hover {
+        background-color: white;
+        color: #D35269;
       }
 
       .container {
@@ -140,7 +130,7 @@
         font-weight: 400;
         font-style: normal;
         font-size: 20px;
-        margin-left: 210px;
+        margin-left: 99px;
         margin-top: 195px;
         line-height: 32px;
       }
@@ -161,19 +151,16 @@
         color: #D35269;
         text-decoration: none;
       }
-      
-      nav a:hover {
-        color: #D35269;
-      }
-
     </style>
   </head>
   <body>
     <nav>
       <ul>
-        <h1><a href="index.html">eg</a></h1>
-    <h2><a href="aboutpage.html">   ABOUT</a></h2>
-        <h2><a href="options.html">RECIPES     </a></h2>
+        <div class="logo">
+          <li><a href="index.html">eg</a></li>
+        </div>
+        <li style="float:right"><a href="aboutpage.html">ABOUT</a></li>
+        <li style="float:right"><a href="options.html">RECIPES</a></li>
       </ul>
     </nav>
 

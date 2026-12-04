@@ -41,59 +41,37 @@
         height: 1602px;
       }
 
-      /* nav bar at the top */
-      nav {
+      ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
         background-color: white;
-        margin: 0px;
-        padding-left: 30px;
-        width: 1440px;
-        height: 70px;
-        margin-top: -5px;
-        margin-left: -5px;
-        gap: 20px;
+        font-family: "GailRock";
+        font-size: 20px;
       }
 
-      /* The eg logo */
-      nav h1 {
+      .logo {
         font-family: "Handjet", sans-serif;
-        font-optical-sizing: auto;
-        font-weight: 500;
-        font-size: 45px;
-        display: inline;
+        font-size: 30px;
+        font-weight: 600;
+      }
+
+      ul li {
         float: left;
-        margin-left: 5px;
-        margin-top: 6.5px;
       }
 
-      /*   The Recipe & About sections */
-      nav h2 {
-        display: inline;
-        float: right;
-        margin-right: 90;
-        right: 150px;
-        font-family: "GailRock";
-        font-weight: 400;
-        font-style: normal;
-      }
-      
-      nav h3 {
-        display: inline;
-        float: right;
-        margin-right: 90;
-        right: 150px;
-        font-family: "GailRock";
-        font-weight: 400;
-        font-style: normal;
+      ul h2 {
+        font-family: "Handjet", sans-serif;
+        font-size: 25px;
       }
 
-      nav a {
-        text-decoration: none;
+      ul li a {
+        display: block;
         color: black;
-      }
-
-      .sections a {
+        text-align: center;
+        padding: 14px 16px;
         text-decoration: none;
-        color: black;
       }
 
       .container {
@@ -153,11 +131,11 @@
         margin-top: -15px;
         line-height: 1.4;
       }
-      
+
       .recipe-about h5 {
-        font-family: "GailRockSemiBold",  sans-serif;
+        font-family: "GailRockSemiBold", sans-serif;
       }
-      
+
       .recipe-about a {
         font-family: "GailRock", sans-serif;
         font-weight: 50;
@@ -170,38 +148,43 @@
       }
 
       .recipe-pic {
-        margin-top: 95px;
+        margin-top: 105px;
         margin-left: 200px;
         min-height: 10px;
         min-width: 10px;
       }
-      
+
       nav a:hover {
         color: #D35269;
       }
-      
+
+      ul li a:hover {
+        background-color: white;
+        color: #D35269;
+      }
+
       .recipe-about a:hover {
         color: #A4AF69;
       }
-
-      
     </style>
   </head>
 
   <body>
     <nav>
       <ul>
-        <h1><a href="index.html">eg</a></h1>
-        <h2><a href="aboutpage.html">ABOUT</a></h2>
-        <h2><a href="options.html">RECIPES</a></h2>
+        <div class="logo">
+          <li><a href="index.html">eg</a></li>
+        </div>
+        <li style="float:right"><a href="aboutpage.html">ABOUT</a></li>
+        <li style="float:right"><a href="options.html">RECIPES</a></li>
       </ul>
     </nav>
     <div class="container">
       <div class="recipe-about">
         <h1>German Chocolate Cookies</h1>
         <h4>A simple yet delicous double chocolate cookie strewn with walnuts, shredded coconut and chocolate chips. These cookies are so good they should come with a warning.</h4>
-        
-        <h5>Original Recipe:</h5>  
+
+        <h5>Original Recipe:</h5>
         <a href="https://cooking.nytimes.com/recipes/1019258-german-chocolate-cookies" target="_blank">Samantha's German Chocolate Cookies</a>
 
       </div>

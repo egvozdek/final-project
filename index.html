@@ -59,60 +59,37 @@
         text-align: center;
       }
 
-      /* nav bar at the top */
-      nav {
-        background-color: white;
-        margin: 0px;
-        padding-left: 30px;
-        width: 1440px;
-        height: 70px;
-        margin-top: -5px;
-        margin-left: -5px;
-        gap: 20px;
-      }
-
-      nav h1 {
-        display: inline;
-        float: left;
-        margin-left: 5px;
-        margin-top: 6.5px;
-      }
-
-      nav h2 {
-        display: inline;
-        float: right;
-        margin-right: 90;
-        right: 150px;
-        font-family: "GailRock";
-        font-weight: 400;
-        font-style: normal;
-      }
-      
-      nav h3 {
-        display: inline;
-        float: right;
-        margin-right: 90;
-        right: 150px;
-        font-family: "GailRock";
-        font-weight: 400;
-        font-style: normal;
-      }
-      
-
       ul {
-        font-weight: 700;
         list-style-type: none;
-        text-align: left;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background-color: white;
+        font-family: "GailRock";
+        font-size: 20px;
       }
 
-      nav li {
-        display: inline-block;
-        margin-right: 20px;
+      .logo {
+        font-family: "Handjet", sans-serif;
+        font-size: 30px;
+        font-weight: 600;
       }
 
-      nav a {
-        text-decoration: none;
+      ul li {
+        float: left;
+      }
+
+      ul h2 {
+        font-family: "Handjet", sans-serif;
+        font-size: 25px;
+      }
+
+      ul li a {
+        display: block;
         color: black;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
       }
 
       .sections a {
@@ -120,12 +97,12 @@
         color: black;
       }
 
-      /*       nav a:hover {
+      ul li a:hover {
+        background-color: white;
         color: #D35269;
-      } */
+      }
 
-      .sections a:hover,
-      nav a:hover {
+      .sections a:hover {
         color: #D35269;
       }
 
@@ -171,9 +148,11 @@
   <body>
     <nav>
       <ul>
-        <h1><a href="index.html">eg</a></h1>
-        <h2><a href="aboutpage.html">ABOUT</a></h2>
-        <h3><a href="options.html">RECIPES</a></h3>
+        <div class="logo">
+          <li><a href="index.html">eg</a></li>
+        </div>
+        <li style="float:right"><a href="aboutpage.html">ABOUT</a></li>
+        <li style="float:right"><a href="options.html">RECIPES</a></li>
       </ul>
     </nav>
     <div class="sections">
